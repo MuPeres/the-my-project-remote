@@ -10,3 +10,5 @@
 # Adicionando remote e dando push
 - Adicionando remote através do comando ```git remote add mfp https://github.com/MuPeres/
 - Agora vou dar o comando ```git push origin master``` nessa alteração
+# Essa sessão estará dosponível apenas na nova branch
+- Chamada "testing"
