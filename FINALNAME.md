@@ -7,4 +7,6 @@
 - Para visualizar preview do arquivo .md basta dar ```Ctrl + Shift + V```
 - Vou adicionar mudanças e não dar stage nesse arquivo agora
 - Vou alterar o nome de CONTRIBUTING para RENAMED
-# Editado sem commit
+# Adicionando remote e dando push
+- Adicionando remote através do comando ```git remote add mfp https://github.com/MuPeres/
+- Agora vou dar o comando ```git push origin master``` nessa alteração
