@@ -20,3 +20,5 @@
 ## Agora aprendendo sobre branches - kill feature
 - A **branch** nada mais é que um ponteiro novo
 - O próximo passo é aprender sobre merging de branches!
+# REFERÊNCIAS
+> Pro Git - 2nd ed.
